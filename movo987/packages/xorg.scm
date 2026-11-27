@@ -6,10 +6,14 @@
   #:use-module (guix download)
   #:use-module (gnu packages xdisorg))
 
+;; Guix ships 2.4.124 and wlroots needs at least 2.4.134.  Drop this package
+;; once Guix's own libdrm reaches that version.
 (define-public libdrm-next
   (package
     (inherit libdrm)
+    (name "libdrm-next")
     (version "2.4.134")
+    (properties '((upstream-name . "libdrm")))
     (source
      (origin
        (method url-fetch)
