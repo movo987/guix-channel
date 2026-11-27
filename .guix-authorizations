@@ -1,0 +1,7 @@
+;; This file lists the keys authorized to sign commits to this channel.
+
+(authorizations
+ (version 0)
+
+ (("6CCE 9F73 9E2A 7C38 67B2  BDEC 9ED2 6BDD E0F3 BAAF"
+   (name "movo987"))))
