@@ -22,14 +22,10 @@
   #:use-module (gnu packages readline)
   #:use-module (gnu packages vulkan)
   #:use-module (gnu packages web)
-  #:use-module (gnu packages wm)
+  #:use-module (gnu packages window-management)
   #:use-module (gnu packages xdisorg)
-  #:use-module (gnu packages xorg)
-  #:use-module (movo987 packages freedesktop)
-  #:use-module (movo987 packages xorg))
+  #:use-module (gnu packages xorg))
 
-;; The source bundles a modified wlroots 0.21, statically linked.  No packaged
-;; wlroots matches that version, so the bundled copy stays.
 (define-public sway-scroll
   (package
     (name "sway-scroll")
@@ -84,7 +80,7 @@ org.freedesktop.impl.portal.Inhibit=none
            json-c
            lcms
            libdisplay-info
-           libdrm-next
+           libdrm
            libevdev
            libinput
            libliftoff
@@ -98,14 +94,14 @@ org.freedesktop.impl.portal.Inhibit=none
            readline
            vulkan-loader
            wayland
-           wayland-protocols-next))
+           wayland-protocols))
     (native-inputs
      (list glslang
            hwdata
            pkg-config
            scdoc
            vulkan-headers
-           wayland-protocols-next))
+           wayland-protocols))
     (home-page "https://github.com/dawsers/scroll")
     (synopsis "Wayland compositor with a scrolling layout")
     (description
