@@ -98,7 +98,7 @@ configured for ShinKouyo's desktop system.")
 
 (define-public linux-zako-headers
   (package
-    (inherit linux-libre-headers-7.3)
+    (inherit linux-libre-headers)
     (name "linux-zako-headers")
     (version %linux-zako-version)
     (source %linux-zako-source)))
