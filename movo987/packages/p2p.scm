@@ -861,9 +861,9 @@
       (guix-crate 'rust-zvariant-derive-5.15.0)
       (guix-crate 'rust-zvariant-utils-4.2.0)))
     (home-page "https://github.com/EasyTier/EasyTier")
-    (synopsis "Full-meshed peer-to-peer VPN")
+    (synopsis "Decentralized mesh VPN with WireGuard support")
     (description
-     "EasyTier is a peer-to-peer VPN built on a full mesh topology.  It
-supports TCP, UDP, WebSocket, WireGuard and QUIC transports, NAT traversal,
-subnet proxies and a management CLI, and needs no central relay server.")
+     "EasyTier is a simple, decentralized mesh VPN with WireGuard support.  It
+also provides TCP, UDP, WebSocket and QUIC transports, NAT traversal, subnet
+proxies and a management CLI, and needs no central relay server.")
     (license license:lgpl3)))
