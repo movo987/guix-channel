@@ -6,10 +6,10 @@
   #:use-module (guix git-download)
   #:use-module (gnu packages freedesktop))
 
-;; Guix ships 1.45 and wlroots needs at least 1.48.  1.49 and 1.50 cannot be
-;; built here: both call dependency('wayland-scanner') and Guix's wayland is
-;; 1.24, which provides no wayland-scanner.pc.  Drop this package once Guix's
-;; own wayland-protocols reaches 1.48.
+;; Guix ships 1.45 and wlroots needs at least 1.48.  1.50 wants a newer
+;; wayland-scanner than Guix provides, and 1.49 fails DTD validation; 1.48 is
+;; the first release that builds here.  Drop this once Guix's own
+;; wayland-protocols reaches 1.48.
 (define-public wayland-protocols-next
   (package
     (inherit wayland-protocols)
