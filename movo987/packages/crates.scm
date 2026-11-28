@@ -152,10 +152,6 @@
   (crate-source "netlink-packet-wireguard" "0.5.0"
                 "05hx4bj4si4rkdxrrn4nrf6lqy7axqxl7bvywsk107nmcpbfg1hm"))
 
-(define-public rust-netlink-sys-0.8.8
-  (crate-source "netlink-sys" "0.8.8"
-                "1bizb26qgk765vg7qyrnwywdwsqzjz68a6s93m4wqsgs23nk0v6d"))
-
 (define-public rust-netlink-sys-0.9.0
   (crate-source "netlink-sys" "0.9.0"
                 "041sm0a1qk3mpwmlrsv8mj1asgbwcrp85q0gjjgg83a21gh3i7f9"))

@@ -501,7 +501,7 @@
       (guix-crate 'rust-netlink-packet-utils-0.5.2)
       rust-netlink-packet-utils-0.6.0
       rust-netlink-packet-wireguard-0.5.0
-      rust-netlink-sys-0.8.8
+      (guix-crate 'rust-netlink-sys-0.8.8)
       rust-netlink-sys-0.9.0
       rust-network-interface-2.0.5
       (guix-crate 'rust-nibble-vec-0.1.0)
