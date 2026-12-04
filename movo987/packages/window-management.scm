@@ -29,7 +29,7 @@
 (define-public sway-scroll
   (package
     (name "sway-scroll")
-    (version "1.12.21")
+    (version "1.12.22")
     (source
      (origin
        (method git-fetch)
@@ -39,12 +39,13 @@
        (file-name (git-file-name name version))
        (sha256
         (base32
-         "1hh20bmcmzdc03kgffz5jwkc5wd4spj7ywqywjmp4qwz1px8ql2s"))))
+         "0a9ykm8ypingqznj9kl9ddn4bb6pc0gqq11zsqm5sjnnvy53svlw"))))
     (build-system meson-build-system)
     (arguments
      (list
       #:configure-flags
       #~(list "-Dsd-bus-provider=basu"
+              "-Dwerror=false"
               "-Dtray=enabled"
               "-Dgdk-pixbuf=enabled"
               "-Dman-pages=enabled")
