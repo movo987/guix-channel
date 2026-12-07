@@ -12,7 +12,7 @@
   #:export (linux-zako
             linux-zako-headers))
 
-(define %linux-zako-version "7.3.7")
+(define %linux-zako-version "7.3.8")
 
 (define %linux-zako-commit
   "2a0bbb9f5911c9895dc18f811cd344faf78da84b")
@@ -22,20 +22,20 @@
     (method url-fetch)
     (uri (string-append
           "https://git.0x0f.dev/movo987/linux-libre-zen-bore/plain/"
-          "releases/v7.3.7-zen.bore2/patches/0001-zen-7.3.7-zen1.patch"))
+          "releases/v7.3.8-zen.bore1/patches/0001-zen-7.3.8-zen1.patch"))
     (file-name "linux-zako-0001-zen.patch")
     (sha256
-     (base32 "0np84ijv6v9r9xjja0mgm9j732w4cpj4rhi9bprpf2pxnip1hrv8"))))
+     (base32 "1pwrcvr8xwdmpi91rf04zlhxic5v0rjnrjmr1jlvj8yqh0k9ww7i"))))
 
 (define %linux-zako-bore-patch
   (origin
     (method url-fetch)
     (uri (string-append
           "https://git.0x0f.dev/movo987/linux-libre-zen-bore/plain/"
-          "releases/v7.3.7-zen.bore2/patches/0002-sched-bore-7.0.0.patch"))
+          "releases/v7.3.8-zen.bore1/patches/0002-sched-bore-7.0.0.patch"))
     (file-name "linux-zako-0002-bore.patch")
     (sha256
-     (base32 "1022sk77ami90272rzn8dayb5z2qirr6iyw5mx118vv5w8qw23gn"))))
+     (base32 "0139782ja1ziq8cb9hyhc4pgxs1a6z6109c97mva9c8l72dr4bbd"))))
 
 (define %linux-zako-source
   (origin
@@ -45,7 +45,7 @@
           %linux-zako-version "-gnu/linux-libre-"
           %linux-zako-version "-gnu.tar.xz"))
     (sha256
-     (base32 "06vh4h9xmcw723423dnspnc5x48nnc9a5xlc15im9c8qjn8pcplx"))
+     (base32 "0s4ssk92zmyn01yydk34ykaymv8ci9hwasqpcyyhrcs9zhh6822i"))
     (patches (list %linux-zako-zen-patch
                    %linux-zako-bore-patch))))
 
