@@ -15,7 +15,7 @@
 (define %linux-zako-version "7.3.8")
 
 (define %linux-zako-commit
-  "2a0bbb9f5911c9895dc18f811cd344faf78da84b")
+  "616c6f03a359dfa4b8bd0bd4dfa999241498e5c0")
 
 (define %linux-zako-zen-patch
   (origin
@@ -57,7 +57,7 @@
           %linux-zako-commit))
     (file-name "linux-zako-defconfig")
     (sha256
-     (base32 "18ab9ynsmyyaaza2p1m09983pka8hf6cwqnn18nb5ym9v7r5l8gp"))))
+     (base32 "0ncrsg6nf2wnch15p0bxlfz4bzsvcmq05bwcvniqn8grgfczz5ln"))))
 
 (define %linux-zako-base
   (customize-linux
